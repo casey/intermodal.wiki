@@ -3,4 +3,4 @@
   - [Torrent Index](TorrentIndex)
 
 - Content
-  - [Content Sources](Content/Sources)
+  - [Content Sources](ContentSources)
