@@ -1,1 +1,3 @@
-[Releases](Releases)
+
+- Feature Ideas
+  - [Releases](Releases)
