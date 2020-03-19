@@ -2,5 +2,4 @@
   - [Releases](Releases)
   - [Torrent Index](TorrentIndex)
 
-- Content
-  - [Content Sources](ContentSources)
+- [Content](Content)
