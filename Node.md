@@ -1,1 +1,1 @@
-- Pay for web downloads from another source.
+- Pay for web downloads of HTTP or BitTorrent content
