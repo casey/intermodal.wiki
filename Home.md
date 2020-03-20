@@ -1,5 +1,5 @@
 - Feature Ideas
   - [Releases](Releases)
-  - [Torrent Index](TorrentIndex)
+  - [Torrent Index](Torrent-Index)
 
 - [Content](Content)
