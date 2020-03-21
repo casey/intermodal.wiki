@@ -1,1 +1,0 @@
-- Pay for web downloads of HTTP or BitTorrent content
